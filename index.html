@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>العطلة في لندن – The Holiday in London</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈️</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f6;--card:#fff;--ink:#16323a;--mute:#5d7279;--brand:#0f6b73;--accent:#d6383a;--soft:#dcefee;--line:#cfe0df;--hl:#fff1bf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c20;--card:#17292f;--ink:#e8f2f1;--mute:#9db5b8;--brand:#5fc3c9;--accent:#ff7a7c;--soft:#1d3a40;--line:#2a444b;--hl:#4a4320}}
+*{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic",Tahoma,serif;font-size:19px;line-height:1.9}
+.en{font-family:"Nunito",system-ui,sans-serif;direction:ltr;text-align:left}
+header{padding:22px 16px 8px;text-align:center}
+h1{margin:0;font-size:28px;line-height:1.4}h1 small{display:block;font-family:"Nunito",sans-serif;font-size:16px;color:var(--mute);font-weight:600}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+nav button{flex:0 0 auto;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px;line-height:1.4;padding:6px 14px;border-radius:999px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+nav .en{display:block;font-size:12px}
+main{max-width:860px;margin:0 auto;padding:6px 14px 40px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
+.btn{border:0;background:var(--brand);color:#fff;font:inherit;font-size:16px;line-height:1.4;padding:8px 16px;border-radius:12px;cursor:pointer}
+.btn.alt{background:var(--soft);color:var(--ink)}.btn.stop{background:var(--accent)}
+.btn:focus-visible,nav button:focus-visible,.card:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#vstat{font-size:13px;color:var(--mute);font-family:"Nunito",sans-serif;direction:ltr}
+.sent{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 16px;margin-bottom:12px}
+.sent.on{background:var(--hl);border-color:var(--accent)}
+.sent .ar{font-size:22px;line-height:2.1}.sent .en{color:var(--mute);font-size:16px;line-height:1.5;margin-top:4px}
+.mini{display:flex;gap:6px;margin-top:8px}.mini button{border:0;background:var(--soft);color:var(--ink);border-radius:10px;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 8px 10px;text-align:center;cursor:pointer}
+.card.on{border-color:var(--accent);background:var(--hl)}
+.pic{font-size:54px;line-height:1.2}
+.card .ar{font-size:21px;font-weight:700;line-height:1.6}.card .en{font-size:15px;color:var(--mute);text-align:center;line-height:1.3}
+.card .mini{justify-content:center}
+.wide{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.note{color:var(--mute);font-size:15px;margin:0 0 10px}
+</style>
+</head>
+<body>
+<header><h1>الْعُطْلَةُ فِي لَنْدَنَ ✈️<small class="en">The Holiday in London</small></h1></header>
+<nav id="tabs" role="tablist"></nav>
+<main>
+<div class="bar"><button class="btn stop" id="stop">⏹ إيقاف · Stop</button><span id="vstat"></span></div>
+<section id="view"></section>
+</main>
+<script>
+var STORY=[
+["فِي الْعُطْلَةِ الصَّيْفِيَّةِ ☀️، رَكِبَ خَلِيفَةُ الطَّائِرَةَ ✈️ مَعَ عَائِلَتِهِ 👨‍👩‍👧‍👦 لِلسَّفَرِ إِلَى لَنْدَنَ.","In the summer holiday, Khalifa boarded the plane with his family to travel to London."],
+["كَانَ خَلِيفَةُ سَعِيدًا جِدًّا 😊، وَكَانَ يَحْمِلُ فِي يَدِهِ كَامِيرَا صَغِيرَةً 📷 لِيَلْتَقِطَ بِهَا أَجْمَلَ الصُّوَرِ 🖼️.","Khalifa was very happy, and he was holding a small camera in his hand to take the most beautiful pictures."],
+["وَصَلَتِ الطَّائِرَةُ إِلَى مَدِينَةِ لَنْدَنَ 🏙️. كَانَ الْجَوُّ بَارِدًا 🥶 وَمُمْطِرًا 🌧️.","The plane arrived in the city of London. The weather was cold and rainy."],
+["لَبِسَ خَلِيفَةُ مِعْطَفًا دَافِئًا 🧥، وَرَكِبَ حَافِلَةً حَمْرَاءَ 🚌 كَبِيرَةً، وَشَاهَدَ مَعَالِمَ الْمَدِينَةِ 🌆.","Khalifa put on a warm coat, rode a big red bus, and saw the city’s landmarks."],
+["مِنْ نَافِذَةِ الْحَافِلَةِ 🪟، شَاهَدَ سَاعَةَ بِيغ بِنَ الْجَمِيلَةَ 🕰️.","From the bus window, he saw the beautiful Big Ben clock."],
+["مَشَى فِي الشَّارِعِ 🚶 تَحْتَ مَطَرٍ خَفِيفٍ 🌦️ حَتَّى وَصَلَ إِلَى قَصْرِ الْمَلِكِ 🏰، وَلَعِبَ فِي الْحَدِيقَةِ قَلِيلًا ⚽.","He walked in the street under a light rain until he reached the King’s palace, and he played in the garden for a little while."],
+["بَعْدَ ذَلِكَ، زَارَ جِسْرَ الْبُرْجِ 🌉 الْجَمِيلَ، وَشَاهَدَ عَيْنَ لَنْدَنَ 🎡 الْكَبِيرَةَ، وَالْتَقَطَ صُوَرًا رَائِعَةً 📸.","After that, he visited the beautiful Tower Bridge, saw the big London Eye, and took wonderful pictures."],
+["شَعَرَ خَلِيفَةُ بِالْجُوعِ 🤤، فَذَهَبَ لِتَنَاوُلِ الطَّعَامِ 🍽️، فَأَكَلَ السَّمَكَ 🐟 وَالْبَطَاطَا الْمَقْلِيَّةَ 🍟.","Khalifa felt hungry, so he went to have a meal, and he ate fish and chips."],
+["كَانَ الطَّعْمُ لَذِيذًا جِدًّا 😋!","The taste was very delicious!"],
+["بَعْدَ ذَلِكَ، شَرِبَ الشَّايَ الْإِنْجِلِيزِيَّ ☕ فِي مَقْهًى صَغِيرٍ 🏠، بَيْنَمَا كَانَ الْمَطَرُ 🌧️ يَتَسَاقَطُ فِي الْخَارِجِ.","After that, he drank English tea in a small café, while the rain was falling outside."],
+["كَانَتْ رِحْلَةً مُمْتِعَةً جِدًّا. 👍","It was a very enjoyable trip."]
+];
+var DICT={
+nouns:{ar:"الأسماء",en:"Nouns",items:[
+["✈️","الطَّائِرَةُ","the plane"],["☀️","الْعُطْلَةُ الصَّيْفِيَّةُ","the summer holiday"],["👨‍👩‍👧‍👦","الْعَائِلَةُ","the family"],["📷","الْكَامِيرَا","the camera"],["🖼️","الصُّوَرُ","the pictures"],["🏙️","لَنْدَنُ","London"],["🌦️","الْجَوُّ","the weather"],["🌧️","الْمَطَرُ","the rain"],["🧥","الْمِعْطَفُ","the coat"],["🚌","الْحَافِلَةُ","the bus"],["🪟","النَّافِذَةُ","the window"],["🕰️","سَاعَةُ بِيغ بِنَ","Big Ben"],["🛣️","الشَّارِعُ","the street"],["🏰","الْقَصْرُ","the palace"],["🌳","الْحَدِيقَةُ","the garden"],["🌉","جِسْرُ الْبُرْجِ","Tower Bridge"],["🎡","عَيْنُ لَنْدَنَ","the London Eye"],["🍽️","الطَّعَامُ","the food"],["🐟","السَّمَكُ","the fish"],["🍟","الْبَطَاطَا الْمَقْلِيَّةُ","the chips"],["☕","الشَّايُ","the tea"],["🏠","الْمَقْهَى","the café"],["🧳","الرِّحْلَةُ","the trip"]]},
+verbs:{ar:"الأفعال",en:"Verbs",items:[
+["🛫","رَكِبَ","he rode / boarded"],["🎒","سَافَرَ","he travelled"],["🤲","يَحْمِلُ","he carries"],["📸","يَلْتَقِطُ","he takes (a photo)"],["🛬","وَصَلَ","he arrived"],["👕","لَبِسَ","he wore"],["👀","شَاهَدَ","he saw"],["🚶","مَشَى","he walked"],["⚽","لَعِبَ","he played"],["🗺️","زَارَ","he visited"],["💭","شَعَرَ","he felt"],["🚪","ذَهَبَ","he went"],["🍴","أَكَلَ","he ate"],["🥤","شَرِبَ","he drank"],["💧","يَتَسَاقَطُ","it falls"],["😊","كَانَ","he was"],["👀","شَاهَدْتُ","I saw"],["🍴","أَكَلْتُ","I ate"],["👕","لَبِسْتُ","I wore"],["🚌","رَكِبْتُ","I rode"],["🚶","مَشَيْتُ","I walked"],["⚽","لَعِبْتُ","I played"],["🥤","شَرِبْتُ","I drank"],["🗺️","زُرْتُ","I visited"]]},
+phrases:{ar:"التراكيب",en:"Phrases",items:[
+["👨‍👩‍👧‍👦","مَعَ عَائِلَتِهِ","with his family"],["😊","سَعِيدًا جِدًّا","very happy"],["🥶","كَانَ الْجَوُّ بَارِدًا","the weather was cold"],["🌦️","مَطَرٌ خَفِيفٌ","a light rain"],["🚌","حَافِلَةٌ حَمْرَاءُ","a red bus"],["🪟","مِنْ نَافِذَةِ الْحَافِلَةِ","from the bus window"],["⏭️","بَعْدَ ذَلِكَ","after that"],["🤤","شَعَرَ بِالْجُوعِ","he felt hungry"],["😋","لَذِيذٌ جِدًّا","very delicious"],["⏳","حَتَّى وَصَلَ","until he reached"],["🕒","بَيْنَمَا","while"],["👍","رِحْلَةٌ مُمْتِعَةٌ","an enjoyable trip"],["🌧️","فِي الْخَارِجِ","outside"],["🎁","لِلسَّفَرِ","for travelling"]]},
+preps:{ar:"حروف الجر والظروف",en:"Prepositions & Adverbs",items:[
+["📦","فِي","in"],["➡️","إِلَى","to"],["🤝","مَعَ","with"],["🏠➡️","مِنْ","from"],["⬇️","تَحْتَ","under"],["🔗","بِ","with / by"],["🎁","لِ","for / to"],["🔚","حَتَّى","until"],["⏭️","بَعْدَ","after"]]}
+};
+var TABS=[["story","القصة","Story"],["nouns","الأسماء","Nouns"],["verbs","الأفعال","Verbs"],["phrases","التراكيب","Phrases"],["preps","حروف الجر والظروف","Prepositions & Adverbs"]];
+var synth=window.speechSynthesis,voices=[],token=0,cur="story";
+var EMO=/[\p{Extended_Pictographic}\u200d\ufe0f\u20e3]/gu;
+function clean(t){return t.replace(EMO,"").replace(/\s+/g," ").trim()}
+function load(){voices=synth?synth.getVoices():[];var a=pick("ar"),e=pick("en");
+ document.getElementById("vstat").textContent=(a?"AR ✓ ":"AR – ")+(e?"EN ✓":"EN –")}
+if(synth){load();synth.onvoiceschanged=load}
+var FEM=/female|laila|salma|hoda|zira|zariyah|amira|hala|mariam|samantha|karen|serena|susan|hazel|moira|kate|fiona|tessa|libby|sonia|aria|jenny/i;
+function pick(l){var m=voices.filter(function(v){return v.lang.toLowerCase().replace("_","-").indexOf(l)===0});
+ if(l==="en"){var gb=m.filter(function(v){return /en-gb/i.test(v.lang)});if(gb.length)m=gb}
+ return m.filter(function(v){return FEM.test(v.name)})[0]||m[0]||null}
+function say(text,lang,done){if(!synth){done&&done();return}
+ var u=new SpeechSynthesisUtterance(clean(text)),v=pick(lang);
+ u.lang=lang==="ar"?"ar-SA":"en-GB";if(v)u.voice=v;u.rate=lang==="ar"?0.8:0.88;u.pitch=1.15;
+ u.onend=u.onerror=function(){done&&done()};synth.speak(u)}
+function halt(){token++;if(synth)synth.cancel();document.querySelectorAll(".on").forEach(function(x){x.classList.remove("on")})}
+function seq(steps,el){halt();var my=token;if(el)el.classList.add("on");
+ (function go(i){if(my!==token)return;if(i>=steps.length){if(el)el.classList.remove("on");return}
+  say(steps[i][0],steps[i][1],function(){setTimeout(function(){go(i+1)},250)})})(0)}
+function playAll(){halt();var my=token,els=document.querySelectorAll(".sent");
+ (function one(i){if(my!==token||i>=els.length)return;var s=STORY[i];els[i].classList.add("on");els[i].scrollIntoView({block:"center",behavior:"smooth"});
+  say(s[0],"ar",function(){if(my!==token)return;say(s[1],"en",function(){els[i].classList.remove("on");setTimeout(function(){one(i+1)},400)})})})(0)}
+function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function mini(steps,el){var m=h("div","mini");
+ [["🔊 عربي",[steps[0]]],["🔊 English",[steps[1]]],["🔊 معًا",steps]].forEach(function(b){var k=h("button",null,b[0]);k.onclick=function(ev){ev.stopPropagation();seq(b[1],el)};m.appendChild(k)});return m}
+function render(id){cur=id;halt();var v=document.getElementById("view");v.textContent="";
+ document.querySelectorAll("#tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.id===id)});
+ if(id==="story"){var bar=h("div","bar"),p=h("button","btn","▶ تشغيل القصة كاملة · Play whole story");p.onclick=playAll;bar.appendChild(p);v.appendChild(bar);
+  STORY.forEach(function(s){var d=h("div","sent");d.appendChild(h("div","ar",s[0]));d.appendChild(h("div","en",s[1]));
+   d.appendChild(mini([[s[0],"ar"],[s[1],"en"]],d));v.appendChild(d)});return}
+ var D=DICT[id];v.appendChild(h("p","note","اضغط على البطاقة لسماع الكلمة بالعربية ثم بالإنجليزية."));
+ var g=h("div","grid"+(id==="phrases"?" wide":""));
+ D.items.forEach(function(it){var c=h("div","card");c.tabIndex=0;c.setAttribute("role","button");
+  c.appendChild(h("div","pic",it[0]));c.appendChild(h("div","ar",it[1]));c.appendChild(h("div","en",it[2]));
+  var st=[[it[1],"ar"],[it[2],"en"]];c.appendChild(mini(st,c));
+  c.onclick=function(){seq(st,c)};c.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();seq(st,c)}};g.appendChild(c)});
+ v.appendChild(g)}
+var nav=document.getElementById("tabs");
+TABS.forEach(function(t){var b=h("button");b.dataset.id=t[0];b.setAttribute("role","tab");b.appendChild(document.createTextNode(t[1]));b.appendChild(h("span","en",t[2]));b.onclick=function(){render(t[0])};nav.appendChild(b)});
+document.getElementById("stop").onclick=halt;
+render("story");
+</script>
+</body>
+</html>
